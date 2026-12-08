@@ -1,11 +1,14 @@
 # PP-SPEC-041: Proof of Efficacy Mapping to OWASP Top 10 for Agentic Applications
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | OWASP Top 10 for Agentic Applications |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -113,7 +116,7 @@ The OWASP Top 10 for Agentic Applications is external OWASP work. OWASP names, r
 
 OWASP GenAI Security Project materials are generally published under Creative Commons terms; the applicable license for the exact upstream artifact/version SHOULD be verified at its authoritative source before substantial reuse.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
